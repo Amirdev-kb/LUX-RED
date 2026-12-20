@@ -71,9 +71,70 @@ body.dark{--bg:#0b1220;--surface:#111c2e;--surface2:#1b2a40;--ink:#edf3fc;--mute
 <div class="docs"><a class="doc" href="https://developer.android.com/docs" target="_blank" rel="noopener"><span class="doc-icon">A</span><div><b>Android Developers</b><p>مستندات رسمی توسعه اندروید</p></div></a><a class="doc" href="https://kotlinlang.org/docs/" target="_blank" rel="noopener"><span class="doc-icon">K</span><div><b>Kotlin</b><p>راهنمای زبان و کتابخانه‌ها</p></div></a><a class="doc" href="https://docs.python.org/3/" target="_blank" rel="noopener"><span class="doc-icon">Py</span><div><b>Python</b><p>مرجع رسمی زبان پایتون</p></div></a><a class="doc" href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener"><span class="doc-icon">F</span><div><b>FastAPI</b><p>راهنمای ساخت API با پایتون</p></div></a><a class="doc" href="https://wiki.archlinux.org/" target="_blank" rel="noopener"><span class="doc-icon">Ar</span><div><b>Arch Wiki</b><p>دانشنامه فنی آرچ لینوکس</p></div></a><a class="doc" href="https://git-scm.com/doc" target="_blank" rel="noopener"><span class="doc-icon">Git</span><div><b>Git</b><p>مستندات کنترل نسخه</p></div></a></div></section>
 <section class="section wrap" id="contact"><div class="contact"><div><div class="eyebrow" style="color:#8eb2ff">07 / CONTACT</div><h2>در ارتباط باشیم؟</h2><p>برای گفت‌وگو درباره پروژه‌ها، همکاری یا دنبال کردن کارهایم از این راه‌ها استفاده کن.</p></div><div class="contact-links"><a href="https://rubika.ir/User_Kamyab" target="_blank" rel="noopener">RUBIKA ↗</a><a href="https://github.com/Amirdev-kb" target="_blank" rel="noopener">GITHUB ↗</a></div></div></section>
 </main>
-<footer class="wrap footer"><strong>AMIR</strong><span>وب‌سایت شخصی و نمونه‌کارها</span><a href="#home">بازگشت به بالا ↑</a><span>© <span id="year"></span></span></footer>
+<footer class="wrap footer"><strong>AMIR</strong><span>وب‌سایت شخصی و نمونه‌کارها</span><a href="#home">بازگشت به بالا ↑</a><span>© <span id="year"></span></span><a href="./admin.html" style="font-size:10px;color:var(--muted)">مدیریت</a></footer>
 <script>
 const nav=document.getElementById('nav'),menu=document.getElementById('menuBtn');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
 document.getElementById('year').textContent=new Date().getFullYear();const toggle=document.getElementById('themeToggle'),meta=document.getElementById('themeColor');function setTheme(dark){document.body.classList.toggle('dark',dark);toggle.textContent=dark?'☀ حالت روز':'☾ حالت شب';meta.content=dark?'#0b1220':'#f7f9fc';try{localStorage.setItem('amir-theme',dark?'dark':'light')}catch(e){}}let dark=false;try{dark=localStorage.getItem('amir-theme')==='dark'}catch(e){}setTheme(dark);toggle.addEventListener('click',()=>setTheme(!document.body.classList.contains('dark')));
+</script>
+
+<style id="amir-feedback-styles">
+body.feedback-gate-active{overflow:hidden}
+#amir-feedback-gate{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 15% 15%,#dce9ff 0,transparent 38%),linear-gradient(135deg,#f7f9fc,#eaf0fb);font-family:Vazirmatn,Tahoma,sans-serif}
+#amir-feedback-gate[hidden]{display:none}
+.afg-card{width:min(560px,100%);background:#fff;border:1px solid #dfe7f3;border-radius:22px;padding:clamp(22px,5vw,38px);box-shadow:0 28px 90px #10264b20;color:#101828}
+.afg-brand{display:flex;align-items:center;gap:10px;font:900 13px Inter,Arial,sans-serif;direction:ltr;color:#245bdb;letter-spacing:1px}
+.afg-brand-mark{width:36px;height:36px;border-radius:11px;background:#101d36;color:#fff;display:grid;place-items:center;font:900 15px Inter,Arial,sans-serif}
+.afg-card h1{font-size:clamp(22px,5vw,30px);line-height:1.7;margin:24px 0 8px;font-weight:900}
+.afg-card>p{font-size:13px;color:#667085;line-height:2.2;margin:0 0 20px}
+.afg-card label{display:block;font-size:12px;font-weight:800;margin:0 0 9px}
+#afg-message{width:100%;min-height:145px;resize:vertical;border:1px solid #d7e0ee;border-radius:13px;padding:14px;background:#f9fbff;color:#101828;font:13px/2 Vazirmatn,Tahoma,sans-serif;outline:none}
+#afg-message:focus{border-color:#245bdb;box-shadow:0 0 0 4px #245bdb18}
+.afg-note{font-size:10px;color:#8490a3;margin:10px 0 17px}
+#afg-submit{width:100%;border:0;border-radius:12px;padding:13px 18px;background:#245bdb;color:#fff;font:800 13px Vazirmatn,Tahoma,sans-serif;cursor:pointer}
+#afg-submit:disabled{opacity:.6;cursor:wait}
+#afg-error{min-height:24px;color:#c0392b;font-size:11px;margin-top:10px}
+.afg-honey{position:absolute!important;right:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+@media(prefers-color-scheme:dark){#amir-feedback-gate{background:radial-gradient(circle at 15% 15%,#1d3558 0,transparent 38%),linear-gradient(135deg,#0b1220,#101d36)}.afg-card{background:#111c2e;border-color:#26364d;color:#edf3fc}.afg-card>p,.afg-note{color:#9aabc2}#afg-message{background:#0b1220;color:#edf3fc;border-color:#33445e}}
+</style>
+<div id="amir-feedback-gate" hidden role="dialog" aria-modal="true" aria-labelledby="afg-title">
+  <form class="afg-card" id="afg-form">
+    <div class="afg-brand"><span class="afg-brand-mark">A</span><span>AMIR · ANONYMOUS FEEDBACK</span></div>
+    <h1 id="afg-title">قبل از ورود، نظرت رو درباره من بنویس</h1>
+    <p>بدون نوشتن اسم یا اطلاعات شخصی، اخلاق و شخصیت من رو صادقانه توصیف کن. پاسخ تو ناشناس ثبت می‌شه و فقط در بخش مدیریت قابل مشاهده است.</p>
+    <label for="afg-message">به نظرت شخصیت و اخلاق امیر چطوره؟</label>
+    <textarea id="afg-message" maxlength="2000" minlength="5" required placeholder="نظرت رو اینجا بنویس..." autocomplete="off"></textarea>
+    <input class="afg-honey" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="afg-note">نام، شماره تلفن و ایمیل ازت نمی‌خوایم. لطفاً اطلاعات شخصی خودت یا دیگران رو ننویس.</div>
+    <button id="afg-submit" type="submit">ثبت ناشناس و ورود به سایت</button>
+    <div id="afg-error" role="status" aria-live="polite"></div>
+  </form>
+</div>
+<script id="amir-feedback-gate-script">
+(function(){
+  var gate=document.getElementById('amir-feedback-gate');
+  var form=document.getElementById('afg-form');
+  var field=document.getElementById('afg-message');
+  var button=document.getElementById('afg-submit');
+  var error=document.getElementById('afg-error');
+  var API='https://odtuldvkmwfvucdkuhkw.supabase.co/functions/v1/portfolio-feedback';
+  var KEY='sb_publishable_TbscqobtMmS1HAbiCBnN-Q_DMpMhJrU';
+  try{if(sessionStorage.getItem('amir-feedback-complete')==='yes')return;}catch(e){}
+  gate.hidden=false;
+  document.body.classList.add('feedback-gate-active');
+  field.focus();
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    var message=field.value.trim();
+    if(message.length<5){error.textContent='لطفاً حداقل ۵ نویسه بنویس.';return;}
+    button.disabled=true;button.textContent='در حال ثبت...';error.textContent='';
+    try{
+      var response=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json','apikey':KEY},body:JSON.stringify({action:'submit',message:message,website:form.elements.website.value})});
+      var result=await response.json();
+      if(!response.ok||!result.ok)throw new Error(result.error||'ثبت پاسخ انجام نشد.');
+      try{sessionStorage.setItem('amir-feedback-complete','yes');}catch(e){}
+      gate.hidden=true;document.body.classList.remove('feedback-gate-active');
+    }catch(e){error.textContent=e.message||'ارتباط برقرار نشد؛ دوباره تلاش کن.';button.disabled=false;button.textContent='ثبت ناشناس و ورود به سایت';}
+  });
+})();
 </script>
 </body></html>
