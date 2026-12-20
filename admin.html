@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d36"><meta name="robots" content="noindex,nofollow">
+<title>پنل مدیریت | AMIR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f7fc;--panel:#fff;--ink:#101828;--muted:#667085;--line:#e4eaf3;--blue:#245bdb;--navy:#101d36;--red:#d04444;--green:#15966a;font-family:Vazirmatn,Tahoma,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);min-height:100vh}.top{background:var(--navy);color:#fff;padding:18px 0}.wrap{width:min(1100px,calc(100% - 32px));margin:auto}.toprow{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font:800 15px Inter,Arial,sans-serif;direction:ltr;letter-spacing:1px}.brand span{color:#83aaff}.top small{color:#c3cee0;font-size:11px}.back{color:#d8e5ff;font-size:11px}.main{padding:34px 0 60px}.login{width:min(430px,100%);margin:7vh auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 60px #10264b12}.login h1{font-size:23px;margin:0 0 6px}.sub{color:var(--muted);font-size:12px;line-height:2;margin:0 0 22px}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:11px;font-weight:800}.field input,.search{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;background:#fbfcff;color:var(--ink);font:13px Vazirmatn,Tahoma,sans-serif;outline:none}.field input:focus,.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px #245bdb18}.btn{border:0;border-radius:10px;padding:11px 16px;background:var(--blue);color:#fff;font:800 12px Vazirmatn,Tahoma,sans-serif;cursor:pointer}.btn:disabled{opacity:.6;cursor:wait}.btn.ghost{background:#eaf0fb;color:#23447e}.btn.danger{background:#fff0f0;color:var(--red)}.error{min-height:22px;color:var(--red);font-size:11px;margin-top:10px}.hidden{display:none!important}.dashhead{display:flex;align-items:end;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:22px}.dashhead h1{font-size:25px;margin:0}.dashhead p{font-size:11px;color:var(--muted);margin:4px 0 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px}.stat span{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font:800 26px Inter,Arial,sans-serif;color:var(--blue);margin-top:5px}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:14px}.search{flex:1;min-width:170px}.filters{display:flex;gap:6px}.filter{border:1px solid var(--line);background:#fff;color:#475467;border-radius:8px;padding:8px 11px;font:700 11px Vazirmatn,Tahoma,sans-serif;cursor:pointer}.filter.active{background:#eaf0ff;border-color:#c8d8ff;color:#214eb6}.list{display:grid;gap:10px}.item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px;display:grid;grid-template-columns:1fr auto;gap:14px}.item.unread{border-right:4px solid var(--blue)}.message{font-size:13px;line-height:2.2;white-space:pre-wrap;overflow-wrap:anywhere}.meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:10px;margin-top:11px}.item-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-start}.mini{border:1px solid var(--line);background:#fff;color:#344054;border-radius:8px;padding:7px 10px;font:700 10px Vazirmatn,Tahoma,sans-serif;cursor:pointer}.mini.red{color:var(--red)}.empty{text-align:center;background:var(--panel);border:1px dashed #cbd6e6;border-radius:13px;padding:45px 15px;color:var(--muted);font-size:12px}.footnote{color:var(--muted);font-size:10px;margin-top:20px;line-height:2}
+@media(max-width:650px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.item{grid-template-columns:1fr}.item-actions{justify-content:flex-start}.toprow{align-items:flex-start;flex-direction:column}.main{padding-top:22px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap toprow"><div><div class="brand">AMIR <span>/ ADMIN</span></div><small>مدیریت بازخوردهای ناشناس</small></div><a class="back" href="./index.html">← بازگشت به سایت</a></div></header>
+<main class="wrap main">
+<section id="loginPanel" class="login">
+<h1>ورود مدیر</h1><p class="sub">این بخش فقط برای مدیر سایت است. اطلاعات ورود به‌صورت امن در سرور بررسی می‌شود.</p>
+<form id="loginForm">
+<div class="field"><label for="username">نام کاربری</label><input id="username" name="username" autocomplete="username" required value="admin"></div>
+<div class="field"><label for="password">رمز عبور</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+<button class="btn" id="loginBtn" type="submit" style="width:100%">ورود به پنل</button><div class="error" id="loginError" role="status"></div>
+</form></section>
+<section id="dashboard" class="hidden">
+<div class="dashhead"><div><h1>داشبورد مدیریت</h1><p>پیام‌های ناشناس ثبت‌شده در وب‌سایت</p></div><div class="actions"><button class="btn ghost" id="refreshBtn">به‌روزرسانی</button><button class="btn ghost" id="exportBtn">خروجی CSV</button><button class="btn danger" id="clearBtn">حذف همه پیام‌ها</button><button class="btn" id="logoutBtn">خروج</button></div></div>
+<div class="stats"><div class="stat"><span>کل پیام‌ها</span><b id="totalCount">۰</b></div><div class="stat"><span>خوانده‌نشده</span><b id="unreadCount">۰</b></div><div class="stat"><span>خوانده‌شده</span><b id="readCount">۰</b></div></div>
+<div class="toolbar"><input class="search" id="searchInput" placeholder="جست‌وجو در متن پیام‌ها..." aria-label="جست‌وجو"><div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="unread">جدید</button><button class="filter" data-filter="read">خوانده‌شده</button></div></div>
+<div id="messageList" class="list"><div class="empty">در حال دریافت پیام‌ها...</div></div>
+<p class="footnote">برای حفظ حریم خصوصی، فرم عمومی نام، ایمیل یا شماره تلفن دریافت نمی‌کند. پیام‌ها فقط از طریق این پنل و با نشست مدیر قابل مدیریت هستند.</p>
+</section>
+</main>
+<script>
+(function(){
+var API='https://odtuldvkmwfvucdkuhkw.supabase.co/functions/v1/portfolio-feedback';
+var KEY='sb_publishable_TbscqobtMmS1HAbiCBnN-Q_DMpMhJrU';
+var loginPanel=document.getElementById('loginPanel'),dashboard=document.getElementById('dashboard');
+var token='';var allItems=[];var filter='all';var searchTimer=null;
+try{token=sessionStorage.getItem('amir-admin-token')||'';}catch(e){}
+function request(action,data){
+var payload=data||{};payload.action=action;if(token)payload.token=token;
+return fetch(API,{method:'POST',headers:{'Content-Type':'application/json','apikey':KEY},body:JSON.stringify(payload)}).then(function(r){return r.json().then(function(v){if(!r.ok)throw new Error(v.error||'درخواست ناموفق بود.');return v;});});
+}
+function showLogin(message){dashboard.classList.add('hidden');loginPanel.classList.remove('hidden');document.getElementById('loginError').textContent=message||'';}
+function showDashboard(){loginPanel.classList.add('hidden');dashboard.classList.remove('hidden');}
+function fmtDate(value){try{return new Date(value).toLocaleString('fa-IR',{dateStyle:'medium',timeStyle:'short'});}catch(e){return value;}}
+function node(tag,cls,text){var el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;}
+function updateStats(items){var unread=items.filter(function(x){return !x.is_read;}).length;document.getElementById('totalCount').textContent=String(items.length);document.getElementById('unreadCount').textContent=String(unread);document.getElementById('readCount').textContent=String(items.length-unread);}
+function render(){
+var term=document.getElementById('searchInput').value.trim().toLocaleLowerCase();
+var items=allItems.filter(function(x){return (filter==='all'||(filter==='read'&&x.is_read)||(filter==='unread'&&!x.is_read))&&(!term||x.message.toLocaleLowerCase().includes(term));});
+updateStats(allItems);
+var host=document.getElementById('messageList');host.replaceChildren();
+if(!items.length){host.appendChild(node('div','empty',allItems.length?'پیامی با این فیلتر پیدا نشد.':'هنوز پیامی ثبت نشده است.'));return;}
+items.forEach(function(item){
+var card=node('article','item'+(item.is_read?'':' unread'));
+var content=node('div','');content.appendChild(node('div','message',item.message));
+var meta=node('div','meta');meta.appendChild(node('span','',fmtDate(item.created_at)));meta.appendChild(node('span','',item.is_read?'خوانده‌شده':'خوانده‌نشده'));content.appendChild(meta);
+var actions=node('div','item-actions');
+var mark=node('button','mini',item.is_read?'علامت‌گذاری به‌عنوان جدید':'علامت‌گذاری به‌عنوان خوانده‌شده');
+mark.type='button';mark.addEventListener('click',function(){request('mark',{id:item.id,is_read:!item.is_read}).then(load).catch(showError);});
+var del=node('button','mini red','حذف');del.type='button';del.addEventListener('click',function(){if(!confirm('این پیام حذف شود؟'))return;request('delete',{id:item.id}).then(load).catch(showError);});
+actions.append(mark,del);card.append(content,actions);host.appendChild(card);
+});
+}
+function showError(error){if(error&&/نشست معتبر/.test(error.message)){token='';try{sessionStorage.removeItem('amir-admin-token');}catch(e){}showLogin('نشست منقضی شد؛ دوباره وارد شو.');return;}alert(error.message||'خطا در ارتباط با سرور');}
+function load(){
+return request('list',{filter:'all'}).then(function(result){allItems=result.items||[];render();showDashboard();}).catch(function(error){if(/نشست معتبر/.test(error.message)){token='';try{sessionStorage.removeItem('amir-admin-token');}catch(e){}showLogin('برای ادامه دوباره وارد شو.');}else showError(error);});
+}
+document.getElementById('loginForm').addEventListener('submit',function(e){
+e.preventDefault();var btn=document.getElementById('loginBtn');var err=document.getElementById('loginError');btn.disabled=true;err.textContent='';
+request('login',{username:document.getElementById('username').value.trim(),password:document.getElementById('password').value}).then(function(result){token=result.token;try{sessionStorage.setItem('amir-admin-token',token);}catch(e){}document.getElementById('password').value='';return load();}).catch(function(error){err.textContent=error.message||'ورود ناموفق بود.';}).finally(function(){btn.disabled=false;});
+});
+document.getElementById('refreshBtn').addEventListener('click',load);
+document.getElementById('logoutBtn').addEventListener('click',function(){request('logout',{}).catch(function(){}).finally(function(){token='';try{sessionStorage.removeItem('amir-admin-token');}catch(e){}showLogin('با موفقیت خارج شدی.');});});
+document.getElementById('clearBtn').addEventListener('click',function(){if(!allItems.length)return;if(!confirm('همه پیام‌ها برای همیشه حذف شوند؟ این کار قابل بازگشت نیست.'))return;request('clear',{}).then(load).catch(showError);});
+document.getElementById('searchInput').addEventListener('input',function(){if(searchTimer)clearTimeout(searchTimer);searchTimer=setTimeout(render,120);});
+document.querySelectorAll('.filter').forEach(function(btn){btn.addEventListener('click',function(){filter=btn.dataset.filter;document.querySelectorAll('.filter').forEach(function(b){b.classList.toggle('active',b===btn);});render();});});
+document.getElementById('exportBtn').addEventListener('click',function(){
+var rows=[['message','created_at','is_read']].concat(allItems.map(function(x){return [x.message,x.created_at,x.is_read?'true':'false'];}));
+var csv='\uFEFF'+rows.map(function(row){return row.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"';}).join(',');}).join('\r\n');
+var url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));var a=node('a');a.href=url;a.download='amir-anonymous-feedback.csv';a.click();URL.revokeObjectURL(url);
+});
+if(token)load();else showLogin('');
+})();
+</script>
+</body></html>
